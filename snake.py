@@ -25,6 +25,13 @@ class Snake:
        snake.speed("fastest")
        self.segment.append(snake)
 
+   def reset_snake(self):
+       for seg in self.segment:
+           seg.goto(1000,1000)
+       self.segment.clear()
+       self.create_snake()
+       self.head = self.segment [0]
+
    def extend_segments(self):
        self.add_segment(self.segment[-1].position())
 
