@@ -42,4 +42,7 @@ while game_is_on:
         snake.reset_snake()
         scoreboard.reset_score()
 
+    # with open("score.txt", mode = "a") as file:
+    #     file.write(f" \n Score is: {str(scoreboard.score)}\n High Score is:{str(scoreboard.high_score)} ")
+
 screen.exitonclick()
